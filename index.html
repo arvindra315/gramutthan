@@ -14,7 +14,7 @@ header{background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08);position:sticky;top
 .logo span{color:#f07b00;display:block;font-size:12px;letter-spacing:1px}
 .nav a{margin-left:18px;text-decoration:none;color:#333;font-weight:600;font-size:15px;cursor:pointer}
 .btn{background:#f07b00;color:#fff!important;padding:9px 18px;border-radius:25px}
-.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200');background-size:cover;background-position:center;color:#fff;text-align:center;padding:90px 20px}
+.hero{background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('diwali1.jpg');background-size:cover;background-position:center;color:#fff;text-align:center;padding:90px 20px}
 .hero h1{font-size:42px;line-height:1.3}
 .hero h1 span{color:#ffc107}
 .hero p{max-width:700px;margin:18px auto;font-size:18px}
@@ -31,6 +31,11 @@ h2{text-align:center;color:#1a7a2e;font-size:30px;margin-bottom:10px}
 .reg{background:#fff3d6;border:1px dashed #f07b00;padding:15px;border-radius:10px;margin-top:15px;font-size:15px}
 .impact{display:flex;justify-content:space-around;text-align:center;background:#1a7a2e;color:#fff;padding:30px 15px;border-radius:16px;margin:20px 0}
 .impact b{font-size:32px;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px}
+.gbox{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.gbox img{width:100%;height:260px;object-fit:cover;display:block}
+.gbox p{padding:12px;text-align:center;font-weight:700;color:#1a7a2e}
+.gtitle{background:#1a7a2e;color:#fff;padding:10px 18px;border-radius:25px;display:inline-block;font-size:18px;margin:30px 0 15px}
 .donate{background:#f07b00;color:#fff;text-align:center;padding:40px 20px;border-radius:16px}
 .donate a{background:#fff;color:#f07b00;padding:12px 30px;border-radius:30px;text-decoration:none;font-weight:800;display:inline-block;margin-top:15px}
 .bankbox{background:#fff;color:#333;text-align:left;max-width:550px;margin:25px auto 0;padding:20px;border-radius:14px}
@@ -40,6 +45,7 @@ h2{text-align:center;color:#1a7a2e;font-size:30px;margin-bottom:10px}
 .bankrow b{color:#111}
 .copybtn{background:#1a7a2e!important;color:#fff!important;padding:4px 12px!important;border-radius:15px!important;font-size:12px!important;margin:0!important;cursor:pointer;border:0}
 .wabtn{background:#25D366!important;color:#fff!important}
+.bignum{font-size:24px;font-weight:800;color:#1a7a2e;display:block;margin:8px 0;word-break:break-all}
 footer{background:#111;color:#ddd;padding:35px 15px;margin-top:30px}
 .foot{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
 .foot h4{color:#ffc107;margin-bottom:10px}
@@ -52,78 +58,26 @@ footer{background:#111;color:#ddd;padding:35px 15px;margin-top:30px}
 <header>
 <div class="nav">
 <div class="logo">🌱 ग्राम उत्थान <span>वेलफेयर फाउंडेशन</span></div>
-<div><a onclick="go('home')">होम</a><a onclick="go('about')">हमारे बारे में</a><a onclick="go('work')">हमारे काम</a><a onclick="go('contact')">संपर्क</a><a class="btn" onclick="go('donate')">दान करें</a></div>
+<div><a onclick="go('home')">होम</a><a onclick="go('about')">हमारे बारे में</a><a onclick="go('work')">हमारे काम</a><a onclick="go('gallery')">फोटो</a><a onclick="go('contact')">संपर्क</a><a class="btn" onclick="go('donate')">दान करें</a></div>
 </div>
 </header>
 
 <section class="hero" id="home">
 <h1>ग्राम का उत्थान,<br><span>देश का उत्थान</span></h1>
-<p>ग्राम नहली, पचोर, राजगढ़ (म.प्र.) से शुरू एक संकल्प - शिक्षा, स्वास्थ्य, किसान कल्याण और महिला सशक्तिकरण के माध्यम से गाँव का संपूर्ण विकास।</p>
+<p>मध्य प्रदेश के एक छोटे से गाँव से शुरू एक संकल्प - शिक्षा, स्वास्थ्य, किसान कल्याण और महिला सशक्तिकरण के माध्यम से गाँव का संपूर्ण विकास।</p>
 <a class="btn2" onclick="go('donate')">❤️ दान करें</a>
-<a class="btn3" onclick="go('work')">हमारे काम देखें →</a>
-<p style="font-size:13px;margin-top:15px">पंजीकरण क्र. 01/04/07/42774/26 | म.प्र. सोसाइटी रजिस्ट्रेशन अधिनियम, 1973 | पंजीकरण दिनांक: 11 फरवरी 2026</p>
+<a class="btn3" onclick="go('gallery')">हमारे काम की फोटो देखें →</a>
+<p style="font-size:13px;margin-top:15px">पंजीकरण क्र. 01/04/07/42774/26 | म.प्र. सोसाइटी रजिस्ट्रेशन अधिनियम, 1973</p>
 </section>
 
 <div class="container" id="about">
 <h2>हमारे बारे में</h2>
 <p class="sub">गाँव को आत्मनिर्भर बनाना ही हमारा लक्ष्य है</p>
 <div class="about">
-<img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=800" alt="ग्रामीण भारत">
+<img src="photo3.jpg" alt="हमारी टीम">
 <div>
 <h3 style="color:#1a7a2e">ग्राम उत्थान वेलफेयर फाउंडेशन</h3>
-<p>ग्राम उत्थान वेलफेयर फाउंडेशन एक पंजीकृत सामाजिक संस्था है जो मध्य प्रदेश शासन द्वारा <b>11 फरवरी 2026</b> को पंजीकृत हुई। हमारा कार्यक्षेत्र ग्राम नहली, तहसील पचोर, जिला राजगढ़ और आस-पास के गाँव हैं।</p><br>
+<p>ग्राम उत्थान वेलफेयर फाउंडेशन एक पंजीकृत सामाजिक संस्था है जो ग्रामीण क्षेत्रों के संपूर्ण विकास के लिए कार्य कर रही है।</p><br>
 <p>हमारा उद्देश्य केवल सहायता देना नहीं, बल्कि गाँव के हर परिवार तक शिक्षा, स्वास्थ्य, रोजगार और नई तकनीक पहुँचाना है।</p>
 <div class="reg">
-<b>📜 पंजीकरण विवरण</b><br>
-पंजीकरण क्र.: <b>01/04/07/42774/26</b><br>
-अधिनियम: मध्य प्रदेश सोसाइटी रजिस्ट्रेशन अधिनियम, 1973<br>
-पता: मकान नं. 76, ग्राम नहली, पोस्ट नहली, तहसील पचोर, जिला राजगढ़ (म.प्र.) - 465680
-</div>
-</div>
-</div>
-<div class="impact">
-<div><b>6+</b> विकास क्षेत्र</div>
-<div><b>30+</b> सामाजिक उद्देश्य</div>
-<div><b>100%</b> गाँव के लिए समर्पित</div>
-</div>
-</div>
-
-<div class="container" id="work">
-<h2>हमारे काम</h2>
-<p class="sub">हमारे 30 उद्देश्यों से चुने गए 6 मुख्य कार्य</p>
-<div class="grid">
-<div class="card"><h3>📚 शिक्षा और कौशल</h3><p>विज्ञान, तकनीकी शिक्षा, आईटीआई, पॉलीटेक्निक, कंप्यूटर शिक्षा, संस्कार केंद्र, बालवाड़ी, पुस्तकालय और व्यावसायिक प्रशिक्षण।</p></div>
-<div class="card"><h3>🏥 स्वास्थ्य और चिकित्सा</h3><p>प्राकृतिक चिकित्सा, आयुर्वेदिक, होम्योपैथिक, योग, नशा-मुक्ति, मानसिक स्वास्थ्य, स्वास्थ्य शिविर और चिकित्सा शिविर।</p></div>
-<div class="card"><h3>🌾 किसान, कृषि और उद्योग</h3><p>कृषि, ऊर्जा, जल, पर्यावरण संरक्षण, नई तकनीक, औषधीय पौधों की खेती और ग्रामीण उद्योग। <b>इसमें डिहाइड्रेशन प्लांट / फूड प्रोसेसिंग प्रशिक्षण भी शामिल है।</b></p></div>
-<div class="card"><h3>👩 महिला और बाल विकास</h3><p>महिला बाल विकास के माध्यम से रोजगार हेतु प्रशिक्षण, युवाओं तथा महिलाओं के व्यक्तित्व विकास हेतु करियर काउंसलिंग और मार्गदर्शन सेवा।</p></div>
-<div class="card"><h3>⚖️ सामाजिक न्याय</h3><p>दहेज प्रथा, बाल विवाह, भ्रूण हत्या जैसी कुरीतियों के विरुद्ध जागरूकता, एससी/एसटी और पिछड़ा वर्ग कल्याण, मुख्यमंत्री कन्यादान योजना का प्रचार।</p></div>
-<div class="card"><h3>🌳 ग्राम स्वराज और पर्यावरण</h3><p>ग्राम स्वराज, पंचायती राज, पर्यावरण संरक्षण, वृक्षारोपण, जल संरक्षण और वन्य जीव संरक्षण।</p></div>
-</div>
-</div>
-
-<div class="container" id="donate">
-<div class="donate">
-<h2 style="color:#fff">आपके सहयोग से बदलेगा गाँव</h2>
-<p>आपका छोटा सा सहयोग किसी बच्चे की पढ़ाई, किसी किसान के प्रशिक्षण और किसी महिला के रोजगार में बदल सकता है।</p>
-<div class="bankbox">
-<h3>🏦 बैंक विवरण - दान के लिए</h3>
-<div class="bankrow"><span>बैंक का नाम</span><b>State Bank of India</b></div>
-<div class="bankrow"><span>शाखा</span><b>इकलेरा (टालेन), राजगढ़ (म.प्र.)</b></div>
-<div class="bankrow"><span>खाता धारक का नाम</span><b>GRAM UTTHAN WELFARE FOUNDATION</b></div>
-<div class="bankrow"><span>खाता नंबर</span><b>45644669792</b> <button class="copybtn" onclick="navigator.clipboard.writeText('45644669792');alert('खाता नंबर कॉपी हो गया!')">कॉपी करें</button></div>
-<div class="bankrow"><span>IFSC कोड</span><b>SBIN0030247</b> <button class="copybtn" onclick="navigator.clipboard.writeText('SBIN0030247');alert('IFSC कोड कॉपी हो गया!')">कॉपी करें</button></div>
-<div class="bankrow"><span>खाता प्रकार</span><b>चालू खाता (Current Account)</b></div>
-<p style="font-size:13px;color:#666;text-align:center;margin-top:10px">दान करने के बाद 94250 34304 पर स्क्रीनशॉट भेज दें, ताकि हम रसीद दे सकें।</p>
-</div>
-<br>
-<a href="tel:9425034304">📞 94250 34304 पर कॉल करें</a>
-<a class="wabtn" href="https://wa.me/919425034304?text=नमस्ते,%20मुझे%20ग्राम%20उत्थान%20वेलफेयर%20फाउंडेशन%20से%20जुड़ना%20है।">💬 WhatsApp पर संदेश भेजें</a>
-</div>
-</div>
-
-<div class="container" id="contact">
-<h2>संपर्क करें</h2>
-<p class="sub">हमसे जुड़ने के लिए संपर्क करें</p>
-<div class="grid">
-<div class="card"><h3>📍 पता</h3><p>ग्राम उत्थान वेलफेयर फाउंडेशन<br>मकान नं. 76, ग्राम नहली,<br>पोस्ट नहली - 465680,<br>तहसील पचोर, जिला राजगढ़,<br>मध्य प्रदेश, भारत</p></div>
-<div class="card"><h3>📞 फोन / व्हाट्सऐप</h3><p><a href="tel:9425034304" style="color:#1a7a2e;font-weight:800
+<b>📜 पंजीकरण विवरण</b
